@@ -1,3 +1,7 @@
+# 6.10.8
+
+- Update the mastodon version to v4.7.7
+
 # 6.10.7
 
 - Update the mastodon version to v4.7.6
