@@ -1,3 +1,9 @@
+# 6.10.9
+
+Important notice: As previously announced, this chart has been replaced by a new one, that you can find [here](https://github.com/mastodon/helm-charts/tree/main/charts/mastodon). It will not be updated to support Mastodon 5.0.
+
+- Update the mastodon version to v4.7.8
+
 # 6.10.8
 
 - Update the mastodon version to v4.7.7
